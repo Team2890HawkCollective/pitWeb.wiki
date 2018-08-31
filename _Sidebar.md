@@ -1,4 +1,3 @@
-* [Home](https://github.com/Team2890/pitWeb/wiki)
 * [Page Breakdown](https://github.com/Team2890/pitWeb/wiki/page-breakdown)
   * [Home](https://github.com/Team2890/pitWeb/wiki/home)
     * [Elements](https://github.com/Team2890/pitWeb/wiki/home#elements)
