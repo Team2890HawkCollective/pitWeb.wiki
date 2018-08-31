@@ -1,0 +1,2 @@
+# Video
+Displays the twitch stream from the [Twitch Stream Channel Name](https://github.com/Team2890/pitWeb/wiki/settings#twitch-stream-channel-name) field in [settings](https://github.com/Team2890/pitWeb/wiki/settings)
